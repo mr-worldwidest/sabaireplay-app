@@ -265,6 +265,10 @@
           The identifier our subscription provider uses for your purchases, so
           Sabai Replay Pro can follow you to a new phone
         </li>
+        <li>
+          A token from Apple, used only to disconnect Sign in with Apple from
+          Sabai Replay when you delete your account
+        </li>
       </ul>
       <p>
         We use these only to sign you in, restore your subscription, and show
@@ -276,15 +280,16 @@
       <p>
         The App sends usage events to Mixpanel, our analytics provider, so we
         can see where people get stuck and improve the App. These events cover
-        onboarding, the subscription screen, purchases, sign-in, and
-        notification permission. They include the answers you give during
+        onboarding, the subscription screen, purchases, sign-in, notification
+        permission, and when the App asks you to rate it. They include the answers you give during
         onboarding: what you train, how long you have trained, what you want to
         work on, your goals, the days you train, where you heard about Sabai
         Replay, and how often common training problems apply to you.
       </p>
       <p>
-        Each event carries a random identifier for the App on your device and,
-        if you sign in, your account identifier. Mixpanel works out an
+        Each event carries a random identifier for the App on your device, your
+        account identifier if you sign in, and basic device details that
+        Mixpanel adds (such as the phone model, iOS version, and App version). Mixpanel works out an
         approximate location (such as country, region, and city) from your IP
         address. We do not send your videos, round content, or training stats
         to Mixpanel, and we do not use analytics for advertising or tracking.
@@ -503,11 +508,13 @@
         then deleted or de-identified.
       </p>
       <p>
-        Your account (Apple user identifier, name, email, and subscription
-        identifier) is kept until you delete it in the App. Analytics events
-        are kept by Mixpanel and used to improve the App; you can ask us to
-        delete analytics linked to you. Subscription records are kept by
-        RevenueCat and Apple as needed to provide and verify your subscription.
+        Your account (Apple user identifier, name, email, subscription
+        identifier, and Apple token) is kept until you delete it in the App.
+        Deleting it also deletes your customer record at RevenueCat,
+        disconnects Sign in with Apple, and asks Mixpanel to delete the
+        analytics linked to your account. Analytics that are not linked to an
+        account are kept by Mixpanel and used to improve the App. Apple keeps
+        its own record of your purchases under its privacy policy.
       </p>
       <p>
         An email address collected only so we can tell you the App is available
@@ -550,12 +557,13 @@
       <p>
         Signing in is optional. If you created an account with Sign in with
         Apple, delete it in the App: You → Delete account. That deletes your
-        account from our account provider and everything Sabai Replay keeps on
-        your phone (sessions, videos, and clips). It does not cancel your
+        account from our account provider, deletes your customer record at our
+        subscription provider, disconnects Sign in with Apple, asks Mixpanel to
+        delete the analytics linked to your account, and erases everything
+        Sabai Replay keeps on your phone (sessions, videos, and clips). It does not cancel your
         subscription, which Apple manages in Settings. If you never signed in,
         there is no account to delete; deleting App content on your device and
-        asking us to delete any support records, analytics, or waitlist address
-        we hold removes your information from the Services.
+        asking us to delete any support records or waitlist address we hold removes your information from the Services.
       </p>
 
       <h2>9. Children’s privacy</h2>
