@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Sabai Replay helps you review every round and improve your game."
+      content="Sabai Replay is a round timer for boxing and Muay Thai that films each round and replays your combos while you rest."
     />
-    <title>Sabai Replay — Improve every round.</title>
+    <title>Sabai Replay — Better every round.</title>
     <link rel="icon" href="sabai-icon.jpg" type="image/jpeg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -83,105 +83,57 @@
         text-align: center;
       }
 
-      .waitlist {
-        width: min(100%, 420px);
+      .eyebrow {
+        margin: 0;
+        color: var(--muted);
+        font-family: Kanit, sans-serif;
+        font-size: 0.82rem;
+        letter-spacing: 0.18em;
+      }
+
+      .lede {
+        margin: 0;
+        color: var(--muted);
+        font-size: 1.05rem;
+        line-height: 1.55;
+      }
+
+      .points {
+        margin: 0;
+        padding: 0;
+        list-style: none;
         display: flex;
         flex-direction: column;
-        align-items: stretch;
-        gap: 10px;
-        margin: 0 auto;
-      }
-
-      .waitlist label[for="email"] {
-        position: absolute;
-        width: 1px;
-        height: 1px;
-        padding: 0;
-        margin: -1px;
-        overflow: hidden;
-        clip: rect(0, 0, 0, 0);
-        white-space: nowrap;
-        border: 0;
-      }
-
-      .waitlist input[type="email"] {
-        width: min(100%, 320px);
-        align-self: center;
-        height: 48px;
-        margin: 0;
-        padding: 0 14px;
-        border: 1px solid #2c2c2c;
-        border-radius: 8px;
-        background: transparent;
-        color: var(--paper);
-        font: inherit;
+        gap: 8px;
         font-size: 1rem;
-        text-align: center;
-      }
-
-      .waitlist input[type="email"]::placeholder {
-        color: var(--muted);
-      }
-
-      .waitlist input[type="email"]:focus-visible {
-        outline: 2px solid var(--paper);
-        outline-offset: 2px;
-      }
-
-      .waitlist button {
-        width: min(100%, 320px);
-        align-self: center;
-        height: 48px;
-        border: 0;
-        border-radius: 8px;
-        background: #fff;
-        color: #000;
-        font: inherit;
-        font-size: 1rem;
-        font-weight: 600;
-        cursor: pointer;
-        transition: opacity 0.2s ease;
-      }
-
-      .waitlist button:hover {
-        opacity: 0.88;
-      }
-
-      .waitlist button:focus-visible {
-        outline: 2px solid var(--paper);
-        outline-offset: 2px;
-      }
-
-      .waitlist button:disabled {
-        opacity: 0.6;
-        cursor: default;
-      }
-
-      .consent-note {
-        margin: 2px 0 0;
-        color: var(--muted);
-        font-size: 0.82rem;
-        line-height: 1.45;
-        text-align: center;
-      }
-
-      .consent-note a {
-        color: inherit;
-      }
-
-      .waitlist-status {
-        margin: 0;
-        color: var(--muted);
-        font-size: 0.9rem;
         line-height: 1.5;
       }
 
-      .honey {
-        position: absolute;
-        left: -9999px;
-        width: 1px;
-        height: 1px;
-        opacity: 0;
+      .store {
+        display: inline-block;
+        padding: 12px 24px;
+        border: 1px solid var(--paper);
+        border-radius: 8px;
+        color: var(--paper);
+        font-weight: 600;
+        text-decoration: none;
+      }
+
+      .store:hover {
+        background: var(--paper);
+        color: var(--ink);
+      }
+
+      .store:focus-visible {
+        outline: 2px solid var(--paper);
+        outline-offset: 2px;
+      }
+
+      .note {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.82rem;
+        line-height: 1.5;
       }
 
       .legal {
@@ -224,111 +176,30 @@
   <body>
     <main>
       <img class="icon" src="sabai-icon.jpg" alt="Sabai Replay app icon" />
-      <h1>Improve every round.<br />Replay the moments that matter.</h1>
-      <form class="waitlist" id="waitlist" novalidate>
-        <label for="email">Email address</label>
-        <input
-          id="email"
-          name="email"
-          type="email"
-          autocomplete="email"
-          inputmode="email"
-          spellcheck="false"
-          required
-          placeholder="Email address"
-        />
-        <input
-          class="honey"
-          type="text"
-          name="_honey"
-          tabindex="-1"
-          autocomplete="off"
-          aria-hidden="true"
-        />
-        <button type="submit">Join the waitlist</button>
-        <p class="waitlist-status" role="status" hidden></p>
-        <p class="consent-note">
-          We use your email for updates about Sabai Replay. Unsubscribe anytime.
-          By joining, you confirm you are 13 or older.
-          <a href="/privacy">Privacy Policy</a>
-        </p>
-      </form>
+      <p class="eyebrow">SABAI REPLAY</p>
+      <h1>Better every round.</h1>
+      <p class="lede">
+        A round timer for boxing and Muay Thai that films each round and
+        replays your combos while you rest.
+      </p>
+      <ul class="points">
+        <li>Prop up your phone. Every round is filmed.</li>
+        <li>Your combos are cut and replayed before the next bell.</li>
+        <li>Your footage never leaves your phone.</li>
+      </ul>
+      <!-- Apple's badge SVG could not be fetched; swap for app-store-badge.svg -->
+      <a class="store" href="https://apps.apple.com/app/id6797399707"
+        >Download on the App Store</a
+      >
+      <p class="note">
+        For iPhone. Sabai Replay Pro is a subscription, with a free trial on
+        the yearly plan.
+      </p>
       <p class="legal">
         View our <a href="/privacy">Privacy Policy</a> |
         <a href="/terms">Terms of Use</a> |
         <a href="/support">Support</a>
       </p>
     </main>
-    <script>
-      const form = document.getElementById("waitlist");
-      const status = form.querySelector(".waitlist-status");
-      const emailInput = form.querySelector("#email");
-      const button = form.querySelector("button");
-
-      form.addEventListener("submit", async (event) => {
-        event.preventDefault();
-        const email = emailInput.value.trim();
-        emailInput.value = email;
-        status.hidden = false;
-
-        if (form.querySelector("[name='_honey']").value) {
-          form.replaceChildren(status);
-          status.textContent = "You're on the list.";
-          return;
-        }
-
-        if (!emailInput.checkValidity()) {
-          status.textContent = "Enter an email address.";
-          emailInput.focus();
-          return;
-        }
-
-        button.disabled = true;
-        const label = button.textContent;
-        button.textContent = "Joining…";
-        status.textContent = "";
-
-        try {
-          const response = await fetch(
-            "https://formsubmit.co/ajax/y1engineeringllc@gmail.com",
-            {
-              method: "POST",
-              headers: {
-                "Content-Type": "application/json",
-                Accept: "application/json",
-              },
-              body: JSON.stringify({
-                email,
-                consent:
-                  "We use your email for updates about Sabai Replay. Unsubscribe anytime. You confirm you are 13 or older.",
-                source: "https://sabaireplay.app",
-                consented_at: new Date().toISOString(),
-                _subject: "Sabai Replay waitlist",
-                _captcha: "false",
-                _template: "box",
-              }),
-            },
-          );
-          const data = await response.json().catch(() => ({}));
-          const message = String(data.message || "");
-          const accepted =
-            data.success === true ||
-            data.success === "true" ||
-            /needs activation/i.test(message);
-          if (!response.ok || !accepted) {
-            status.textContent = "Couldn't add that email. Try again.";
-            button.disabled = false;
-            button.textContent = label;
-            return;
-          }
-          form.replaceChildren(status);
-          status.textContent = "You're on the list.";
-        } catch {
-          status.textContent = "Couldn't add that email. Try again.";
-          button.disabled = false;
-          button.textContent = label;
-        }
-      });
-    </script>
   </body>
 </html>
